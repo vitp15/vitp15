@@ -25,45 +25,57 @@ Designed, built and published by me, from the first sketch to the store: product
 <table>
   <tr>
     <td align="center" width="33%">
-      <a href="https://vitp15.github.io/solvyx/"><img src="https://vitp15.github.io/img/apps/solvyx/icon-256.png" width="96" alt="Solvyx"></a><br>
-      <a href="https://vitp15.github.io/solvyx/"><strong>Solvyx</strong></a><br>
-      <sub>Eight logic puzzles. One calm app.</sub><br>
-      <sub>Flutter · Dart · Drift (SQLite)</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://vitp15.github.io/naova/"><img src="https://vitp15.github.io/img/apps/naova/icon-256.png" width="96" alt="Naova"></a><br>
-      <a href="https://vitp15.github.io/naova/"><strong>Naova</strong></a><br>
-      <sub>Log a migraine in seconds. See your own patterns.</sub><br>
-      <sub>Flutter · Dart · SQLite</sub>
-    </td>
-    <td align="center" width="33%">
-      <a href="https://vitp15.github.io/huglet/"><img src="https://vitp15.github.io/img/apps/huglet/icon-256.png" width="96" alt="Huglet"></a><br>
-      <a href="https://vitp15.github.io/huglet/"><strong>Huglet</strong></a><br>
-      <sub>Draw something. It lands on their home screen.</sub><br>
-      <sub>Flutter · Dart · Supabase</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
       <a href="https://vitp15.github.io/moneymanager/"><img src="https://vitp15.github.io/img/apps/moneymanager/icon-256.png" width="96" alt="MoneyManager"></a><br>
       <a href="https://vitp15.github.io/moneymanager/"><strong>MoneyManager</strong></a><br>
       <sub>Expenses, budgets and 150+ currencies, in sync.</sub><br>
       <sub>Flutter · Dart · PostgreSQL · <a href="https://play.google.com/store/apps/details?id=com.vitpapps.moneymanager">Google Play</a></sub>
     </td>
     <td align="center" width="33%">
-      <a href="https://vitp15.github.io/sliceward/"><img src="https://vitp15.github.io/img/apps/sliceward/icon-256.png" width="96" alt="Sliceward"></a><br>
-      <a href="https://vitp15.github.io/sliceward/"><strong>Sliceward</strong></a><br>
-      <sub>A puzzle about dimensions, from a point to 4D.</sub><br>
-      <sub>Godot 4 · GDScript · Headless property tests</sub>
+      <a href="https://vitp15.github.io/huglet/"><img src="https://vitp15.github.io/img/apps/huglet/icon-256.png" width="96" alt="Huglet"></a><br>
+      <a href="https://vitp15.github.io/huglet/"><strong>Huglet</strong></a><br>
+      <sub>Draw something. It lands on their home screen.</sub><br>
+      <sub>Flutter · Dart · Supabase · <a href="https://play.google.com/store/apps/details?id=com.vitpapps.huglet">Google Play</a></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://vitp15.github.io/orewalk/"><img src="https://vitp15.github.io/img/apps/orewalk/icon-256.png" width="96" alt="Orewalk"></a><br>
+      <a href="https://vitp15.github.io/orewalk/"><strong>Orewalk</strong></a><br>
+      <sub>Walk to claim real land. Mine what is really there.</sub><br>
+      <sub>Flutter · Dart · MapLibre · <a href="https://play.google.com/store/apps/details?id=com.vitpapps.orewalk">Google Play</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <a href="https://vitp15.github.io/solvyx/"><img src="https://vitp15.github.io/img/apps/solvyx/icon-256.png" width="96" alt="Solvyx"></a><br>
+      <a href="https://vitp15.github.io/solvyx/"><strong>Solvyx</strong></a><br>
+      <sub>Eight logic puzzles. One calm app.</sub><br>
+      <sub>Flutter · Dart · Riverpod · <a href="https://play.google.com/store/apps/details?id=com.vitpapps.solvyx">Google Play</a></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://vitp15.github.io/mathine/"><img src="https://vitp15.github.io/img/apps/mathine/icon-256.png" width="96" alt="Mathine"></a><br>
+      <a href="https://vitp15.github.io/mathine/"><strong>Mathine</strong></a><br>
+      <sub>A factory for numbers.</sub><br>
+      <sub>Godot 4 · GDScript · Deterministic simulation · <a href="https://play.google.com/store/apps/details?id=com.vitpapps.mathine">Google Play</a></sub>
     </td>
     <td align="center" width="33%">
       <a href="https://vitp15.github.io/impossible-taxi/"><img src="https://vitp15.github.io/img/apps/impossible-taxi/icon-256.png" width="96" alt="Impossible Taxi"></a><br>
       <a href="https://vitp15.github.io/impossible-taxi/"><strong>Impossible Taxi</strong></a><br>
       <sub>If it looks connected, it is.</sub><br>
-      <sub>Godot 4 · GDScript · Custom perspective-alignment engine</sub>
+      <sub>Godot 4 · GDScript · Custom perspective-alignment engine · <a href="https://play.google.com/store/apps/details?id=com.vitpapps.impossibletaxi">Google Play</a></sub>
     </td>
   </tr>
   <tr>
+    <td align="center" width="33%">
+      <a href="https://vitp15.github.io/sliceward/"><img src="https://vitp15.github.io/img/apps/sliceward/icon-256.png" width="96" alt="Sliceward"></a><br>
+      <a href="https://vitp15.github.io/sliceward/"><strong>Sliceward</strong></a><br>
+      <sub>A puzzle about dimensions, from a point to 4D.</sub><br>
+      <sub>Godot 4 · GDScript · Headless property tests · <a href="https://play.google.com/store/apps/details?id=com.vitpapps.sliceward">Google Play</a></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://vitp15.github.io/naova/"><img src="https://vitp15.github.io/img/apps/naova/icon-256.png" width="96" alt="Naova"></a><br>
+      <a href="https://vitp15.github.io/naova/"><strong>Naova</strong></a><br>
+      <sub>Log a migraine in seconds. See your own patterns.</sub><br>
+      <sub>Flutter · Dart · SQLite · <a href="https://play.google.com/store/apps/details?id=com.vitpapps.naova">Google Play</a> · <a href="https://apps.apple.com/app/id6789275954">App Store</a></sub>
+    </td>
     <td align="center" width="33%">
       <a href="https://vitp15.github.io/imnuri-tineret-cahul/"><img src="https://vitp15.github.io/img/apps/imnuri-tineret-cahul/icon-256.png" width="96" alt="Imnuri Tineret Cahul"></a><br>
       <a href="https://vitp15.github.io/imnuri-tineret-cahul/"><strong>Imnuri Tineret Cahul</strong></a><br>
