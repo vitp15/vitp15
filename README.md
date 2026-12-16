@@ -16,7 +16,7 @@
   <a href="mailto:vitp.work@gmail.com">vitp.work@gmail.com</a>
 </p>
 
-I can take a problem from the first conversation to production: choose the stack, design the architecture and the CI/CD, implement and ship. Writing code since 2020, production software since 2024.
+I can take a problem from the first conversation to production: choose the stack, design the architecture and the CI/CD, implement and ship. Building apps since 2019, production software since 2024.
 
 ## Apps and games
 
