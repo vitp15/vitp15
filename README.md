@@ -54,7 +54,7 @@ Designed, built and published by me, from the first sketch to the store: product
       <a href="https://vitp15.github.io/mathine/"><img src="https://vitp15.github.io/img/apps/mathine/icon-256.png" width="96" alt="Mathine"></a><br>
       <a href="https://vitp15.github.io/mathine/"><strong>Mathine</strong></a><br>
       <sub>A factory for numbers.</sub><br>
-      <sub>Godot 4 · GDScript · Deterministic simulation · <a href="https://play.google.com/store/apps/details?id=com.vitpapps.mathine">Google Play</a></sub>
+      <sub>Godot 4 · GDScript · Deterministic simulation · <a href="https://play.google.com/store/apps/details?id=com.vitpapps.mathine">Google Play</a> · <a href="https://apps.apple.com/app/id6821986321">App Store</a></sub>
     </td>
     <td align="center" width="33%">
       <a href="https://vitp15.github.io/impossible-taxi/"><img src="https://vitp15.github.io/img/apps/impossible-taxi/icon-256.png" width="96" alt="Impossible Taxi"></a><br>
